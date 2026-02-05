@@ -1,0 +1,7 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-id="novas" tvg-name="NovaS" tvg-logo="" group-title="Serbia",Nova S
+https://best-str.umn.cdn.united.cloud/stream?stream=hp7000&sp=novas&channel=novashd&u=novas&p=n0v43!23t001&player=m3u8
+
+#EXTINF:-1 tvg-id="n1srp" tvg-name="N1" tvg-logo="" group-title="Serbia",N1
+https://best-str.umn.cdn.united.cloud/stream?stream=sp1400&sp=infon1&channel=n1srp&u=infon1&p=n1Sh4redSecre7iNf0&player=m3u8
